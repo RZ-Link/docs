@@ -26,6 +26,7 @@ export default defineConfig({
                         {text: 'Create Local Debian Repository', link: '/linux/create-local-debian-repository'},
                         {text: 'Create Local YUM Repository', link: '/linux/create-local-yum-repository'},
                         {text: 'HAProxy', link: '/linux/haproxy'},
+                        {text: 'tcpdump', link: '/linux/tcpdump'},
                     ]
                 }
             ],
